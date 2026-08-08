@@ -1,4 +1,11 @@
-Estudiante de Analisis de sistemas empresariales y Desarrollador de Proyectos
-Desarrollé un sistema automatizado utilizando Google Sheets, Google Apps Script y Gmail para generar, convertir y enviar documentos automáticamente mediante formularios y validación de datos.
-Investigué el impacto de la Inteligencia Artificial y herramientas Generative AI en la educación moderna, analizando plataformas como ChatGPT y Copilot.
-Diseño interfaces modernas y responsivas para dispositivos móviles y tablets utilizando Figma, aplicando principios de experiencia de usuario y diseño visual.
+## 💫 Sobre mí:
+
+¡Hola! Soy **José Francisco**, soy de San Vicente - Cañete. Siempre en busca de nuevos desafíos y oportunidades para aprender. 
+
+Mi enfoque principal es Analisis de sistemas empresariales y tengo un deseo constante de mejorar mis habilidades y colaborar en proyectos innovadores.
+
+Soy una persona autodidacta, persistente y siempre dispuesta a superar obstáculos. Mi objetivo es destacar y aportar mi creatividad y energía en cada proyecto.
+
+## 🎓 Educación
+
+- **Actualmente estoy cursando Analisis de sistemas empresariales** — *Valle Grande* 
